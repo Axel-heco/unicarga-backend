@@ -26,8 +26,8 @@
                th:href="@{/pedidos/editar/{id}(id=${pedido.idPedido}, prodId=${prod.idProducto})}"
                class="product-pill-item text-decoration-none text-dark"
                th:classappend="${productoActivo != null and productoActivo.idProducto == prod.idProducto} ? ' active' : ''">
-              <span th:text="'ID.' + ${prod.idProducto}">ID.#</span>
-              <span th:text="${prod.nombreProducto}">Producto</span>
+              <span th:text="'ID.' + ${prod.idProducto}">ID.# </span>
+              <span th:text="${prod.nombreProducto}"> Producto</span>
             </a>
             <p th:if="${#lists.isEmpty(productos)}" class="text-muted text-center mb-0">No hay productos en el catálogo.</p>
           </div>
